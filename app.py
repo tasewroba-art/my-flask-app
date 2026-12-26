@@ -4,6 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return render_template("index.html")
+    fruits = ["apple", "banana", "mango"]
+    return render_template("index.html", name="Robel", fruits=fruits)
 
 app.run(debug=True)

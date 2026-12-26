@@ -4,7 +4,13 @@
     <title>My Website</title>
 </head>
 <body>
-    <h1>Hello from Robel</h1>
+    <h1>Hello from {{ name }}</h1>
     <p>This is my website</p>
+
+    <ul>
+    {% for fruit in fruits %}
+        <li>{{ fruit }}</li>
+    {% endfor %}
+    </ul>
 </body>
 </html>
